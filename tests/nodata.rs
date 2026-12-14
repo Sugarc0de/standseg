@@ -127,11 +127,12 @@ fn nodata_never_contributes_to_a_centroid() {
         }
     }
     let c = segment(img_from(nl, ns, 1, data), Some(&mask));
-    for r in 1..=c.nreg {
+    // Region ids are 1-based; the slice still panics if a region is missing.
+    for (i, &centroid) in c.centroids[1..=c.nreg].iter().enumerate() {
+        let r = i + 1;
         assert_eq!(
-            c.centroids[r], 10.0,
-            "region {r} centroid is {} -- nodata leaked in",
-            c.centroids[r]
+            centroid, 10.0,
+            "region {r} centroid is {centroid} -- nodata leaked in"
         );
     }
 }
