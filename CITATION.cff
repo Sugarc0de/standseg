@@ -7,6 +7,8 @@ type: software
 authors:
   - given-names: Elaine
     family-names: Ye
+  - given-names: Nicholas C.
+    family-names: Coops
 repository-code: https://github.com/Sugarc0de/standseg
 abstract: >-
   A Rust implementation of the multi-resolution forest stand segmentation
