@@ -5,8 +5,9 @@ message: >-
   describing the algorithm it implements.
 type: software
 authors:
-  - given-names: Elaine
+  - given-names: Yinan
     family-names: Ye
+    alias: Elaine Ye
   - given-names: Nicholas C.
     family-names: Coops
 repository-code: https://github.com/Sugarc0de/standseg
@@ -33,7 +34,7 @@ preferred-citation:
     A multi-resolution forest stand segmentation algorithm integrating Landsat
     imagery and forest structural, age, and species attributes
   authors:
-    - given-names: Elaine
+    - given-names: Yinan
       family-names: Ye
     - given-names: Nicholas C.
       family-names: Coops
