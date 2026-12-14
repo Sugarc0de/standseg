@@ -43,7 +43,7 @@ Provenance:
 | Setting | Value | Where |
 |---|---|---|
 | Loss / gain threshold | shift ≥ max(50 Mg ha⁻¹, 0.5 × max(before, after)); both criteria must hold | `LOSS_ABS`, `LOSS_REL` |
-| Before / after levels | means over up to 4 quarters each side, at least 2 | `WINDOW`, `MIN_WINDOW` |
+| Before / after levels | medians over up to 4 quarters each side, at least 2 | `WINDOW`, `MIN_WINDOW` |
 | Confirmation | ≥ 25 % shift in the same direction in at least one of height, cover, density | `CONFIRM_REL` |
 | Minimum patch | 11 px (≈ 1 ha), 8-connected; holes ≤ 11 px filled | `MIN_PATCH`, `HOLE_MAX` |
 | Regrowth | AGB from < 20 to ≥ 35 Mg ha⁻¹ with a rise ≥ 15, only where non-treed at T1 or after a detected loss | `REGROW_TO`, `REGROW_RISE` |
