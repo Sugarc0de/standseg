@@ -1,0 +1,8 @@
+# Default working folder (inputs and every output); see README.md
+work/
+
+# Figure data and renders written by scripts/export_r_figures.py and the R scripts
+figures/*/data/
+figures/*/*.pdf
+figures/*/*.png
+figures/*.zip
